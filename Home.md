@@ -15,4 +15,4 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 ## Release Notes
 
-0.1.0 - Requires the Atlassian Plugin SDK version 5.0.13. 
+### 0.1.0 - Requires the Atlassian Plugin SDK version 5.0.13. 
