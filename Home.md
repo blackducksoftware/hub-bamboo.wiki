@@ -1,6 +1,6 @@
 ## Documentation
 
-0.1.0 - Requires Atlassian Plugin SDK version 5.0.13. You must install the SDK before you can build this version of the plugin. To build the Bamboo plugin run you will need to do the following:
+0.1.0 - Requires Atlassian Plugin SDK version 5.0.13. You must install the SDK before you can build this version of the plugin. To build the Bamboo plugin you will need to do the following:
 
 1. atlas-mvn clean - this will remove the target folder and its contents if it exists providing you with a clean workspace to build
 
