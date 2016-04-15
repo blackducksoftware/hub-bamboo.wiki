@@ -16,4 +16,8 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 ## Release Notes
 
 ### 0.1.0 
-* Requires the Atlassian Plugin SDK version 5.0.13. 
+* Black Duck Hub Admin configuration located in the Add-Ons section of the Bamboo server.
+* Black Duck Hub Admin supports configuring the Hub URL, username, and password.
+* Black Duck Hub Scan Task to configure scanning a project and uploading data to the Black Duck Hub
+* Supports build failure on Black Duck Hub Policy Violations.
+* Requires the Atlassian Plugin SDK version 5.0.13 for development purposes. 
