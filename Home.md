@@ -15,6 +15,10 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 ## Release Notes
 
+### 0.1.1 
+* Addresses issue regarding the installation and configuration of the plugin.
+* Addresses the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
+
 ### 0.1.0 
 * Black Duck Hub Admin configuration located in the Add-Ons section of the Bamboo server.
 * Black Duck Hub Admin supports configuring the Hub URL, username, and password.
