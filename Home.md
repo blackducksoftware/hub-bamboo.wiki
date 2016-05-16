@@ -1,4 +1,5 @@
 ## Documentation
+Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bamboo/wiki/Development-Notes) page for the latest information for developers to build the plugin.
 
 0.1.0 - Requires Atlassian Plugin SDK version 5.0.13. You must install the SDK before you can build this version of the plugin. To build the Bamboo plugin you will need to do the following:
 
