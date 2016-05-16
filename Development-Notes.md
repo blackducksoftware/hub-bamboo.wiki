@@ -1,12 +1,22 @@
 # Setup
 * Download a Java 7 SDK.
-* Download Atlassian SDK - 5.0.13:  This project requires the 5.0.13 version in order to be able to compile a plugin for Bamboo version 5.4.2 with the Java SDK 7.
-* Atlassian SDK Setup: https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
-* IDE Setup: https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/set-up-the-eclipse-ide-for-windows
+* Download Atlassian SDK - 5.0.13:  This project requires the 5.0.13 version in order to be able to compile a plugin for Bamboo version 5.4.2 with the Java SDK 7.  Below are links for your convenience to download the SDK:
+    * Linux (TGZ Tar Ball)
+        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-tgz/versions
+    * Mac OSX
+        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-mac/versions
+    * Windows
+        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-windows/versions
+    * Debian
+        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-deb/versions
+* Atlassian SDK Setup
+    * https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
+* IDE Setup
+    * https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/set-up-the-eclipse-ide-for-windows
 
 These setup steps are provided in the documentation located here: https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
 
-# Importing Project Into Eclipse
+# Importing the Project Into Eclipse
 Once you have setup your system you can import the project into your IDE.  Below are instructions for the Eclipse IDE.  If you use another IDE you will need to find the appropriate documentation for importing a Maven project into your IDE.
 
 1. Download a copy of the source code.
@@ -36,3 +46,7 @@ Now that you have the source code and IDE setup you, can make changes to the cod
     * This command will create the target folder, if it does NOT exist.
     * Will compile the source code, execute unit tests, and create the plugin jar file.
     * The plugin jar file will be named hub-bamboo-<version>.jar as defined in the POM file (i.e. hub-bamboo-0.1.0.jar).
+
+# References
+* [Bamboo Plugin Guide](https://developer.atlassian.com/bamboodev/bamboo-plugin-guide)
+* [Set Up the Eclipse IDE for Linux](https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/set-up-the-eclipse-ide-for-linux)
