@@ -16,6 +16,10 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 ## Release Notes
 
+### 1.0.0
+* Generate Hub Risk Report
+* Addressed an issue regarding the installation and configuration of the plugin.
+* Addressed the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
 ### 0.1.1 
 * Addresses an issue regarding the installation and configuration of the plugin.
 * Addresses the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
