@@ -1,6 +1,9 @@
 ## Documentation
 Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bamboo/wiki/Development-Notes) page for the latest developer information for building the plugin.
 
+1.0.0 - Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.  The hub-atlassian-config plugin can be downloaded here:
+https://github.com/blackducksoftware/hub-atlassian-config/releases/tag/1.0.0
+
 0.1.0 - Requires Atlassian Plugin SDK version 5.0.13. You must install the SDK before you can build this version of the plugin. To build the Bamboo plugin, you must do the following:
 
 1. atlas-mvn clean - This removes the target folder and its contents (if it exists), providing you with a clean workspace in which to build.
@@ -17,6 +20,7 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 ## Release Notes
 
 ### 1.0.0
+* Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.
 * Generate Hub Risk Report
 * Addressed an issue regarding the installation and configuration of the plugin.
 * Addressed the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
