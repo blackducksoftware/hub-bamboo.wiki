@@ -1,6 +1,7 @@
 ## Documentation
 Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bamboo/wiki/Development-Notes) page for the latest developer information for building the plugin.
 
+2.0.0 - Added support for Bamboo 5.10.0 and higher.  Requires JDK 1.8 and Atlassian SDK 6.2.4 or higher.
 1.0.0 - Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.  The hub-atlassian-config plugin can be downloaded here:
 https://github.com/blackducksoftware/hub-atlassian-config/releases/tag/1.0.0
 
@@ -18,7 +19,11 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
  
 
 ## Release Notes
-
+### 2.0.0
+* Addressed issue #13 Proxy Settings Cached
+* Addressed issue #11 Policy Violation Error Message Missing
+* Supports Bamboo 5.10.0 and higher
+* Requires Atlassian SDK 6.2.4 or higher to compile.
 ### 1.0.0
 * Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.
 * Generate Hub Risk Report
