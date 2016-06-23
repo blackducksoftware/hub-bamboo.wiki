@@ -1,14 +1,25 @@
 # Setup
+## hub-bamboo 2.0.0
+* Download Java 8 SDK.
+* Download Atlassian SDK - 6.2.4 or higher
+
+## hub-bamboo 0.1.0 - 1.0.0
 * Download Java 7 SDK.
-* Download Atlassian SDK - 5.0.13.  This project requires the 5.0.13 version to compile a plugin for Bamboo version 5.4.2 with the Java SDK 7.  Below are links for your convenience to download the SDK:
-    * Linux (TGZ tar ball):
-        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-tgz/versions
-    * Mac OSX:
-        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-mac/versions
-    * Windows:
-        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-windows/versions
-    * Debian:
-        * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-deb/versions
+* Download Atlassian SDK - 5.0.13.  This project requires the 5.0.13 version to compile a plugin for Bamboo version 5.4.2 with the Java SDK 7. 
+ 
+## Atlassian SDK Download 
+
+Below are links for your convenience to download the SDK:
+* Linux (TGZ tar ball):
+    * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-tgz/versions
+* Mac OSX:
+    * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-mac/versions
+* Windows:
+    * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-windows/versions
+* Debian:
+    * https://marketplace.atlassian.com/plugins/atlassian-plugin-sdk-deb/versions
+
+## Setup Documentation
 * Atlassian SDK setup:
     * https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
 * IDE setup:
