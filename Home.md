@@ -23,8 +23,10 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
  
 
 ## Release Notes
+
 ### 2.0.1
 * Fixing the Report view, Users will need to clear the browser cache if the report does not render correctly.
+
 ### 2.0.0
 * Addressed issue #13 Proxy Settings Cached
 * Addressed issue #11 Policy Violation Error Message Missing
