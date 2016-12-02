@@ -22,29 +22,3 @@ Refer to the Atlassian SDK documentation for further information on installing a
 https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
  
 
-## Release Notes
-
-### 2.0.1
-* Fixing the Report view, Users will need to clear the browser cache if the report does not render correctly.
-
-### 2.0.0
-* Addressed issue #13 Proxy Settings Cached
-* Addressed issue #11 Policy Violation Error Message Missing
-* Supports Bamboo 5.10.0 and higher
-* Requires Atlassian SDK 6.2.4 or higher to compile.
-* Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.
-### 1.0.0
-* Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.
-* Generate Hub Risk Report
-* Addressed an issue regarding the installation and configuration of the plugin.
-* Addressed the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
-### 0.1.1 
-* Addresses an issue regarding the installation and configuration of the plugin.
-* Addresses the NullPointerException when installing the Hub Scan CLI during the execution of the Black Duck Hub Scan Task.
-
-### 0.1.0 
-* Black Duck Hub Admin configuration located in the Add-Ons section of the Bamboo server.
-* Black Duck Hub Admin supports configuring the Hub URL, username, and password.
-* Black Duck Hub Scan Task to configure scanning a project and uploading data to the Black Duck Hub.
-* Supports build failure on Black Duck Hub policy violations.
-* Requires the Atlassian Plugin SDK version 5.0.13 for development purposes. 
