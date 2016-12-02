@@ -3,7 +3,7 @@ Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bam
 
 ### Requirement:  Bamboo Server must be restarted when upgrading versions of this plugin.
 
-**2.0.0 **- Added support for Bamboo 5.10.0 and higher.  Requires JDK 1.8 and Atlassian SDK 6.2.4 or higher.  Requires the hub-atlassian-config plugin which can be downloaded here:
+**2.0.0** - Added support for Bamboo 5.10.0 and higher.  Requires JDK 1.8 and Atlassian SDK 6.2.4 or higher.  Requires the hub-atlassian-config plugin which can be downloaded here:
 https://github.com/blackducksoftware/hub-atlassian-config/releases/tag/1.0.0
 
 **1.0.0** - Requires the hub-atlassian-config plugin to be installed prior to installation of this plugin.  The hub-atlassian-config plugin can be downloaded here:
