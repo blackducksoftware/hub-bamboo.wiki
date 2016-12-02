@@ -6,6 +6,9 @@
 
 ### 2.0.1
 * Fixing the Report view, Users will need to clear the browser cache if the report does not render correctly.
+* JRE preserves certificates (https://github.com/blackducksoftware/hub-jenkins/wiki/Preserving-custom-JAVA-certificates)
+* Phase 'In Development' bug fix.
+* Report shows component violations
 
 ### 2.0.0
 * Addressed issue #13 Proxy Settings Cached
