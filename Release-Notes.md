@@ -1,6 +1,6 @@
 ## Release Notes
 
-### 2.0.2
+### 2.1.0
 * Rare proxy bug fixed, caused connection cycling
 * ClassNotFoundException: com.sun.net.httpserver.HttpHandler issue fixed
 
