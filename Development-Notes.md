@@ -1,5 +1,5 @@
 # Setup
-## hub-bamboo 2.0.0
+## hub-bamboo 2.0.0+
 * Download Java 8 SDK.
 * Download Atlassian SDK - 6.2.4 or higher
 
