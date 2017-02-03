@@ -1,5 +1,13 @@
 ## Release Notes
 
+### 3.0.0
+* Atlassian Configuration requirement dropped.  Hub Bamboo now has its own Hub configuration section.
+* Users can now globally configure scanning within workspaces.
+* Added the option to automatically remove log files for successful scans.
+* Added the option to exclude specific directories during scans.
+* Added support for code location configuration.
+* Added the option for dry run scanning.
+
 ### 2.1.0
 * Rare proxy bug fixed, caused connection cycling
 * ClassNotFoundException: com.sun.net.httpserver.HttpHandler issue fixed
