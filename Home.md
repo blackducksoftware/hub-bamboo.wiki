@@ -3,14 +3,7 @@ Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bam
 
 ### Requirement:  Bamboo Server must be restarted when upgrading versions of this plugin.
 
-**3.0.0**
-
-*** Atlassian Config no longer a dependency!  **
-* Users can now globally configure scanning within workspaces.
-* Added the option to automatically remove log files for successful scans.
-* Added the option to exclude specific directories during scans.
-* Added support for code location configuration.
-* Added the option for dry run scanning.
+**3.0.0** - Atlassian Configuration no longer required.
 
 **2.0.0** - Added support for Bamboo 5.10.0 and higher.  Requires JDK 1.8 and Atlassian SDK 6.2.4 or higher.  Requires the hub-atlassian-config plugin which can be downloaded here:
 https://github.com/blackducksoftware/hub-atlassian-config/releases/tag/1.0.0
