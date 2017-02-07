@@ -1,5 +1,8 @@
 ## Release Notes
 
+### 3.0.1
+* Fix for Risk Report not properly rendering due to "missing path"
+
 ### 3.0.0
 * Atlassian Configuration requirement dropped.  Hub Bamboo now has its own Hub configuration section.
 * Users can now globally configure scanning within workspaces.
